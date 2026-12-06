@@ -2,14 +2,22 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #FFFFFF;
+    background-color: #fff;
+}
+
+* {
+    box-sizing: border-box;
 }
 
 header{
     background: linear-gradient(to right, #002F6C, #00B5AD);
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: center;
     color: #fff;
-    padding: 10px 0;
-    text-align: center;
+    padding: 12px clamp(16px, 3%, 48px);
+    gap: 20px;
 }
 
 footer {
@@ -19,6 +27,8 @@ footer {
     text-align: center;
     bottom: 0;
     width: 100%;
+    margin-top: 20px;
+    text-align: center;
 }
 
 footer p {
@@ -27,10 +37,17 @@ footer p {
 }
 
 .welcome-section {
+    width: min(90%, 1500px);
+    max-width: 1500px;
+    margin: clamp(24px, 4vw, 50px) auto;
     text-align: center;
     border-bottom: 3px;
-    padding: 60px 20px;
+    padding: clamp(24px, 5vw, 60px) clamp(16px, 3vw, 36px);
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 10px 30px rgba(0, 51, 102, 0.1);
 }
+
 
 .hero-content {
     max-width: 850px;
@@ -38,25 +55,36 @@ footer p {
 }
 
 .hero-welcome h1{
-    font-size: 36px;
+    font-size: clamp(2rem, 5vw, 3.5rem);
     font-family: Arial, sans-serif;
     color: #002F6C;
     margin-bottom: 20px;
 }
 
 .hero-subtitles{
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 1.5;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    font-weight: 700;
+    line-height: 1.6;
     font-family: Arial, sans-serif;
     color: #002F6C;
-    margin-bottom: 20px;
 }
 
 .logo {
-    width: 150px;
-    height: 150px;
+    width: clamp(64px, 8vw, 100px);
+    height: auto;
     border-radius: 100%;
+    flex-shrink: 0;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-family: Arial, sans-serif;
+    color: #003366;
+    text-align: center;
+    margin: 0 0 20px;
 }
 
 h2 {
@@ -71,9 +99,10 @@ nav .image-link-list {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 100px;
+    gap: 20px;
     list-style: none;
-    padding-left: 0;
+    padding: 0;
+    margin: 0;
 }
 
 nav .image-link-list li {
@@ -81,28 +110,32 @@ nav .image-link-list li {
 }
 
 .Article {
-    width: 1000px;
+    width: 100%;
+    max-width: 560px;
     height: auto;
     display: block;
     margin: 6px auto 0;
 }
 
 .Questionnaire {
-    width: 1000px;
+    width: 100%;
+    max-width: 560px;
     height: auto;
     display: block;
     margin: 6px auto 0;
 }
 
 .Recommendation {
-    width: 1000px;
+    width: 100%;
+    max-width: 560px;
     height: auto;
     display: block;
     margin: 6px auto 0;
 }
 
 .Whats_New {
-    width: 1000px;
+    width: 100%;
+    max-width: 560px;
     height: auto;
     display: block;
     margin: 6px auto 0;
@@ -110,10 +143,11 @@ nav .image-link-list li {
 
 .card-questionnaire {
     background: transparent;
-    width: 400px;
-    flex: 1 1 auto;
+    width: auto;
+    flex: 1 1 50%;
     min-width: 0;
     display: flex;
+    justify-content: center;
 }
 
 .card-text-questionnaire {
@@ -131,10 +165,11 @@ nav .image-link-list li {
 
 .card-articles {
     background: transparent;
-    width: 400px;
-    flex: 1 1 auto;
+    width: auto;
+    flex: 1 1 50%;
     min-width: 0;
     display: flex;
+    justify-content: center;
 }
 
 .card-text-articles {
@@ -151,10 +186,11 @@ nav .image-link-list li {
 
 .card-recommendation {
     background: transparent;
-    width: 400px;
-    flex: 1 1 auto;
+    width: auto;
+    flex: 1 1 50%;
     min-width: 0;
     display: flex;
+    justify-content: center;
 }
 
 .card-text-recommendation {
@@ -171,10 +207,11 @@ nav .image-link-list li {
 
 .card-what-is-new {
     background: transparent;
-    width: 400px;
-    flex: 1 1 auto;
+    width: auto;
+    flex: 1 1 50%;
     min-width: 0;
     display: flex;
+    justify-content: center;
 }
 
 .card-text-what-is-new {
@@ -196,7 +233,7 @@ nav .image-link-list li {
     background: linear-gradient(to right, #002F6C, #00B5AD);
     width: 100%;
     box-sizing: border-box;
-    padding: 16px;
+    padding: clamp(12px, 2vw, 24px);
 }
 
 .article-item {
@@ -206,7 +243,7 @@ nav .image-link-list li {
     background: linear-gradient(to right, #002F6C, #00B5AD);
     width: 100%;
     box-sizing: border-box;
-    padding: 16px;
+    padding: clamp(12px, 2vw, 24px);
 }
 
 .recommendation-item {
@@ -216,7 +253,7 @@ nav .image-link-list li {
     background: linear-gradient(to right, #002F6C, #00B5AD);
     width: 100%;
     box-sizing: border-box;
-    padding: 16px;
+    padding: clamp(12px, 2vw, 24px);
 }
 
 .what-is-new-item {
@@ -226,13 +263,13 @@ nav .image-link-list li {
     background: linear-gradient(to right, #002F6C, #00B5AD);
     width: 100%;
     box-sizing: border-box;
-    padding: 16px;
+    padding: clamp(12px, 2vw, 24px);
 }
 
 .side-text-questionnaire {
     max-width: 750px;
     text-align: center;
-    flex: 1px;
+    flex: 1 1 50%;
     margin-left: auto;
 }
 
@@ -247,7 +284,7 @@ nav .image-link-list li {
 .side-text-articles {
     max-width: 750px;
     text-align: center;
-    flex: 1px;
+    flex: 1 1 50%;
     margin-left: auto;
 }
 
@@ -262,7 +299,7 @@ nav .image-link-list li {
 .side-text-recommendation {
     max-width: 750px;
     text-align: center;
-    flex: 1px;
+    flex: 1 1 50%;
     margin-left: auto;
 }
 
@@ -277,7 +314,7 @@ nav .image-link-list li {
 .side-text-what-is-new {
     max-width: 750px;
     text-align: center;
-    flex: 1px;
+    flex: 1 1 50%;
     margin-left: auto;
 }
 
@@ -287,4 +324,68 @@ nav .image-link-list li {
     letter-spacing: 0.5px;
     word-spacing: 1px;
     margin: 0;
+}
+
+.topnav {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.topnav-links {
+    width: 100%;
+}
+
+.topnav-links ul {
+    list-style-type: none;
+    flex-wrap: wrap;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.topnav a {
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 12px clamp(8px, 1vw, 16px);
+    text-decoration: none;
+    font-size: clamp(15px, 1.3vw, 20px);
+}
+
+.topnav a:hover {
+    background-color: #ddd;
+    border-radius: 25px;
+    color: black;
+}
+
+@media (max-width: 700px) {
+    header {
+        justify-content: center;
+    }
+
+    .topnav {
+        flex-basis: 100%;
+    }
+
+    .questionnaire-item,
+    .article-item,
+    .recommendation-item,
+    .what-is-new-item {
+        flex-direction: column;
+    }
+
+    .card-questionnaire,
+    .card-articles,
+    .card-recommendation,
+    .card-what-is-new,
+    .side-text-questionnaire,
+    .side-text-articles,
+    .side-text-recommendation,
+    .side-text-what-is-new {
+        width: 100%;
+        flex-basis: auto;
+        margin: 0;
+    }
 }
