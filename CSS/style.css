@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4;
+    background-color: #FFFFFF;
 }
 
 header{
@@ -19,6 +19,38 @@ footer {
     text-align: center;
     bottom: 0;
     width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.welcome-section {
+    text-align: center;
+    border-bottom: 3px;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.hero-welcome h1{
+    font-size: 36px;
+    font-family: Arial, sans-serif;
+    color: #002F6C;
+    margin-bottom: 20px;
+}
+
+.hero-subtitles{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+    font-family: Arial, sans-serif;
+    color: #002F6C;
+    margin-bottom: 20px;
 }
 
 .logo {
@@ -38,22 +70,221 @@ h2 {
 nav .image-link-list {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 12px;
+    align-items: flex-start;
+    gap: 100px;
     list-style: none;
     padding-left: 0;
 }
 
+nav .image-link-list li {
+    margin-bottom: 20px;
+}
+
 .Article {
-    width: 500px;
+    width: 1000px;
     height: auto;
     display: block;
     margin: 6px auto 0;
 }
 
-.Home {
-    width: 500px;
+.Questionnaire {
+    width: 1000px;
     height: auto;
     display: block;
     margin: 6px auto 0;
+}
+
+.Recommendation {
+    width: 1000px;
+    height: auto;
+    display: block;
+    margin: 6px auto 0;
+}
+
+.Whats_New {
+    width: 1000px;
+    height: auto;
+    display: block;
+    margin: 6px auto 0;
+}
+
+.card-questionnaire {
+    background: transparent;
+    width: 400px;
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+}
+
+.card-text-questionnaire {
+    margin: 0;
+    flex: 0 0 160px;
+}
+
+.card-text-questionnaire h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
+}
+
+.card-articles {
+    background: transparent;
+    width: 400px;
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+}
+
+.card-text-articles {
+    margin-top: 12px;
+}
+
+.card-text-articles h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
+}
+
+.card-recommendation {
+    background: transparent;
+    width: 400px;
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+}
+
+.card-text-recommendation {
+    margin-top: 12px;
+}
+
+.card-text-recommendation h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
+}
+
+.card-what-is-new {
+    background: transparent;
+    width: 400px;
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+}
+
+.card-text-what-is-new {
+    margin-top: 12px;
+}
+
+.card-text-what-is-new h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
+}
+
+.questionnaire-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background: linear-gradient(to right, #002F6C, #00B5AD);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+}
+
+.article-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background: linear-gradient(to right, #002F6C, #00B5AD);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+}
+
+.recommendation-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background: linear-gradient(to right, #002F6C, #00B5AD);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+}
+
+.what-is-new-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background: linear-gradient(to right, #002F6C, #00B5AD);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+}
+
+.side-text-questionnaire {
+    max-width: 750px;
+    text-align: center;
+    flex: 1px;
+    margin-left: auto;
+}
+
+.side-text-questionnaire h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
+}
+
+.side-text-articles {
+    max-width: 750px;
+    text-align: center;
+    flex: 1px;
+    margin-left: auto;
+}
+
+.side-text-articles h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
+}
+
+.side-text-recommendation {
+    max-width: 750px;
+    text-align: center;
+    flex: 1px;
+    margin-left: auto;
+}
+
+.side-text-recommendation h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
+}
+
+.side-text-what-is-new {
+    max-width: 750px;
+    text-align: center;
+    flex: 1px;
+    margin-left: auto;
+}
+
+.side-text-what-is-new h2 {
+    color: #fff;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 0;
 }
